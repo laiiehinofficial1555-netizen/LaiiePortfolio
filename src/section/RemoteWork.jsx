@@ -15,7 +15,7 @@ export const RemoteWork = () => (
             Remote work
           </p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-             <span className="text-[26px]"> Open to remote opportunities</span>
+             <span className="text-[26px]"> Have remote opportunities</span>
           </h2>
           <p className="mt-4 leading-8 text-white/70">
             I’m currently studying Information Technology and welcome remote
