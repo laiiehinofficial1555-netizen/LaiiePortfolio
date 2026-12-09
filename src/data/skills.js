@@ -1,8 +1,9 @@
-import { Database } from "lucide-react";
+import { Code2, Coffee, Database } from "lucide-react";
 import {
   SiBootstrap,
   SiCss,
   SiDjango,
+  SiDotnet,
   SiGithub,
   SiHtml5,
   SiLaravel,
@@ -20,4 +21,7 @@ export const skills = [
   { name: "GitHub", percent: 89, color: "#FFFFFF", Icon: SiGithub },
   { name: "Database", percent: 80, color: "#60A5FA", Icon: Database },
   { name: "PHP / Laravel", percent: 40, color: "#FF2D20", Icon: SiLaravel },
+  { name: "C#", percent: 10, color: "#68217A", Icon: Code2 },
+  { name: ".NET", percent: 10, color: "#512BD4", Icon: SiDotnet },
+  { name: "Java", percent: 10, color: "#007396", Icon: Coffee },
 ];
